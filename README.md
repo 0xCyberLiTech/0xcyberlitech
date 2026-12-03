@@ -37,6 +37,16 @@ Chaque brique présentée sur ce profil tourne en **production réelle 24h/24 et
 | [**SOC COCKPIT**](https://github.com/0xCyberLiTech/SOC)<br/>*Extreme HUD v5.5* | **38 tuiles télémétriques temps réel** sur 5 pages · **Suricata IDS** (90k+ sig.) · **CrowdSec WAF** · **Falco `modern_ebpf` EDR (4/4 VMs)** · **Wazuh SIEM** · Riposte noyau `< 1 s` · **Studio Back-Office** | [**Livre Blanc SOC →**](https://0xcyberlitech.com/soc-rd.html) | [**Dépôt GitHub SOC →**](https://github.com/0xCyberLiTech/SOC)<br/>[<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer SOC sur GitHub" />](https://github.com/0xCyberLiTech/SOC) |
 | [**JARVIS MARK-VII**](https://github.com/0xCyberLiTech/JARVIS)<br/>*Orchestrateur IA Local* | **Triple LLM Plug &amp; Play** (**Ministral 3 14B**, **Qwen 3.5 9B**, **Gemma 4 26B MoE** hybride) sur **RTX 5080 16 Go** · **56 règles `< 50 ms` (dont Zabbix 8 MCP)** · **10 scènes Holo 3D (coquille HUD vectorielle)** · **Mémoire Hermès RAG** &amp; **22 outils MCP** | [**Livre Blanc JARVIS →**](https://0xcyberlitech.com/jarvis-rd.html)<br/>[**Blueprint &amp; Démo 3D →**](https://0xcyberlitech.com/blueprint-jarvis.html) | [**Dépôt GitHub JARVIS →**](https://github.com/0xCyberLiTech/JARVIS)<br/>[<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer JARVIS sur GitHub" />](https://github.com/0xCyberLiTech/JARVIS) |
 
+<div align="center">
+
+| **Tunnel Kill Chain 6 Arches (Verre Borosilicate)** | **Bastion 3D · Carte Mère Vectorielle &amp; Falco eBPF** | **Bâtiment 3D Synoptique Vivant (AST 690/690)** |
+|:---:|:---:|:---:|
+| [![Tunnel Kill Chain 6 Arches](https://raw.githubusercontent.com/0xCyberLiTech/JARVIS/main/assets/jarvis-holo-killchain.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) | [![Bastion 3D Falco eBPF](https://raw.githubusercontent.com/0xCyberLiTech/JARVIS/main/assets/jarvis-holo-bastion.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) | [![Synoptique 3D AST 690/690](https://raw.githubusercontent.com/0xCyberLiTech/JARVIS/main/assets/jarvis-holo-synoptic.png)](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d) |
+
+[**Lancer la Démo Cinéma Holo 3D V3.8 (HD 1080p · 7m07 · Coquille HUD Vectorielle) sur 0xcyberlitech.com →**](https://0xcyberlitech.com/blueprint-jarvis.html#bp-holo3d)
+
+</div>
+
 ---
 
 
