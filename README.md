@@ -25,6 +25,29 @@
 
 ---
 
+## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 00 // DOSSIER LABO PHARE — QWEN 4 35B MoE SUR `llama-server b13171` (12 / 16 / 24 Go VRAM)
+<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
+
+> **Ne pas « poser un LLM et débrouille-toi » :** retour d'expérience complet mesuré en **Chambre Blanche (`A / B / C`)** puis en **Production Live** — remplacement de `Gemma 4 26B` (`54,4 tok/s`) par **`Qwen 4 35B-A3B MoE`** sur la branche officielle **`llama-server b13171`** (fork `Strata` écarté pour crashs Windows), **audit KV-Cache 5 causes** (`0 % → 82,8–94,5 %`), **grille de calibrage 12 / 16 / 24 Go VRAM**, extraits sanitisés (`models-preset.ini` + `KV_DYNAMIC_BOUNDARY`) et **Explorateur Architectural Interactif 9 vues**.
+
+| Indicateur Mesuré (Banc RTX 5080 16 Go + 64 Go DDR5) | Avant (`Gemma 4` / Non Audité) | Après (`Qwen 4 MoE` · `b13171`) | Gain Prouvé |
+|:---|:---:|:---:|:---:|
+| **Débit Génération Live** | `54,4 tok/s` (`Gemma 4`) | **`95,1 tok/s`** | **`+74,8 %`** |
+| **TTFT Chambre Blanche / Prod** | `3 109 ms` / `5 020 ms` | **`765 ms` / `1 344 ms`** | **`2,16×` à `3,7×`** |
+| **KV-Cache Prompt Hit (Audit 5 Causes)** | `0,0 %` en prod | **`82,8 %` – `94,5 %`** | **`+82,8 pts`** |
+| **Durée Réponse Complète Live** | `21,0 s` (double prefill) | **`1,71 s`** | **`12×` plus rapide** |
+| **VRAM Libre & Interface Holo 3D** | Risque OOM | **`3,8 Go libres` · `142,2 FPS`** | **`0` freeze `> 100 ms`** |
+
+<div align="center">
+
+[**[DOSSIER LABO] Lire l'Étude Complète Qwen 4 MoE (Benchmarks, Calibrage 12/16/24 Go & Extraits Code) sur 0xcyberlitech.com →**](https://0xcyberlitech.com/labo-qwen4-moe.html)
+
+[**[BLUEPRINT] Explorer le Circuit Vivant Interactif JARVIS (9 Vues, 12 Skills & Traceur Fibres Optiques) →**](https://0xcyberlitech.com/blueprint-jarvis.html)
+
+</div>
+
+---
+
 ## <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/icons/wire-plan.svg" width="18" height="18" align="absmiddle" alt="" /> 01 // LE DOUBLE SANCTUAIRE R&D (PRODUCTION 24/7)
 <img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/glow-section-cyan.svg" width="100%" alt="" />
 
@@ -35,7 +58,7 @@ Chaque brique présentée sur ce profil tourne en **production réelle 24h/24 et
 | Sanctuaire | Architecture & Spécifications Clés | Portail R&D (`0xcyberlitech.com`) | Dépôt & Tuto GitHub |
 |:---|:---|:---:|:---:|
 | [**SOC COCKPIT**](https://github.com/0xCyberLiTech/SOC)<br/>*Extreme HUD v5.5* | **38 tuiles télémétriques temps réel** sur 5 pages · **Suricata IDS** (90k+ sig.) · **CrowdSec WAF** · **Falco `modern_ebpf` EDR (4/4 VMs)** · **Wazuh SIEM** · Riposte noyau `< 1 s` · **Studio Back-Office** | [**Livre Blanc SOC →**](https://0xcyberlitech.com/soc-rd.html) | [**Dépôt GitHub SOC →**](https://github.com/0xCyberLiTech/SOC)<br/>[<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer SOC sur GitHub" />](https://github.com/0xCyberLiTech/SOC) |
-| [**JARVIS MARK-VII**](https://github.com/0xCyberLiTech/JARVIS)<br/>*Orchestrateur IA Local* | **Triple LLM Plug &amp; Play** (**Ministral 3 14B**, **Qwen 3.5 9B**, **Gemma 4 26B MoE** hybride) sur **RTX 5080 16 Go** · **56 règles `< 50 ms` (dont Zabbix 8 MCP)** · **10 scènes Holo 3D (coquille HUD vectorielle)** · **Mémoire Hermès RAG** &amp; **22 outils MCP** | [**Livre Blanc JARVIS →**](https://0xcyberlitech.com/jarvis-rd.html)<br/>[**Blueprint &amp; Démo 3D →**](https://0xcyberlitech.com/blueprint-jarvis.html) | [**Dépôt GitHub JARVIS →**](https://github.com/0xCyberLiTech/JARVIS)<br/>[<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer JARVIS sur GitHub" />](https://github.com/0xCyberLiTech/JARVIS) |
+| [**JARVIS MARK-VII**](https://github.com/0xCyberLiTech/JARVIS)<br/>*Orchestrateur IA Local* | **Triple LLM Plug &amp; Play** (**Qwen 4 35B-A3B MoE `b13171` 95 tok/s**, **Ministral 3 14B**, **Qwen 3.5 9B**) sur **RTX 5080 16 Go** · **56 règles `< 50 ms` (Zabbix 8 MCP)** · **12 Skills + Aile Veille** · **12 scènes Holo 3D (Fibres Optiques &amp; Bibliothèque)** · **Hermès RAG** &amp; **22 outils MCP** | [**Dossier Labo Qwen 4 →**](https://0xcyberlitech.com/labo-qwen4-moe.html)<br/>[**Blueprint &amp; Circuit 9 Vues →**](https://0xcyberlitech.com/blueprint-jarvis.html)<br/>[**Livre Blanc JARVIS →**](https://0xcyberlitech.com/jarvis-rd.html) | [**Dépôt GitHub JARVIS →**](https://github.com/0xCyberLiTech/JARVIS)<br/>[<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer JARVIS sur GitHub" />](https://github.com/0xCyberLiTech/JARVIS) |
 
 <div align="center">
 
@@ -58,7 +81,7 @@ flowchart LR
     WAN["[WAN] Flux Internet Hostiles 24/7"] --> FW["[DEFENSE] Filtrage Perimetrique<br/>Suricata IDS · CrowdSec WAF"]
     FW --> PVE["[HYPERVISEUR] Dorsale Proxmox VE 9<br/>Isolation VLAN & VMs Dediees"]
     PVE --> SOC["[SOC] Cockpit Extreme HUD v5.5<br/>38 Tuiles · Falco eBPF EDR · Studio"]
-    PVE --> JARVIS["[IA] JARVIS Stark Mark-VII + Holo 3D<br/>Triple LLM (MoE 26B) · RTX 5080 16GB"]
+    PVE --> JARVIS["[IA] JARVIS Stark Mark-VII + 12 Holo 3D<br/>Triple LLM (Qwen 4 35B MoE) · RTX 5080 16GB"]
     SOC <-->|"Bus Telemetrique Read-Only < 200ms"| JARVIS
     JARVIS --> VOICE["[AUDIO] Boucle Vocale Souveraine<br/>Faster-Whisper STT · Antoine HD TTS"]
     SOC --> PORTAL["[PORTAIL] Portail R&D Officiel<br/>https://0xcyberlitech.com"]
@@ -95,7 +118,7 @@ L'ensemble des procédures d'infrastructure, de durcissement et de supervision c
 
 | Domaine | Atelier Technique | Périmètre Opérationnel & Technologies | Dossiers | Accès Direct |
 |:---|:---|:---|:---:|:---:|
-| **SANCTUAIRE R&D** | [**JARVIS Mark-VII**](https://github.com/0xCyberLiTech/JARVIS) | Orchestrateur IA souverain Triple LLM (Ministral 14B / Qwen 9B / Gemma 4 26B MoE), 10 scènes Holo 3D, Zabbix 8 MCP | `Vitrine` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer JARVIS" />](https://github.com/0xCyberLiTech/JARVIS) |
+| **SANCTUAIRE R&D** | [**JARVIS Mark-VII**](https://github.com/0xCyberLiTech/JARVIS) | Orchestrateur IA souverain Triple LLM Plug &amp; Play (Qwen 4 35B MoE `b13171` / Ministral 14B / Qwen 9B), 12 Skills, 12 scènes Holo 3D, Zabbix 8 MCP | `Vitrine` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer JARVIS" />](https://github.com/0xCyberLiTech/JARVIS) |
 | **SANCTUAIRE R&D** | [**SOC Cockpit v5.5**](https://github.com/0xCyberLiTech/SOC) | Poste de commandement Cyberdéfense 38 tuiles, Suricata IDS, CrowdSec WAF, Falco `modern_ebpf` EDR, Wazuh SIEM | `Vitrine` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer SOC" />](https://github.com/0xCyberLiTech/SOC) |
 | **CYBERDÉFENSE** | [**Cybersécurité**](https://github.com/0xCyberLiTech/Cybersecurite) | Durcissement Debian 12, 13 & 14, Suricata 7 IDS/IPS, CrowdSec ipset noyau, sécurisation | `18` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer Cybersécurité" />](https://github.com/0xCyberLiTech/Cybersecurite) |
 | **CYBERDÉFENSE** | [**Firewall**](https://github.com/0xCyberLiTech/Firewall) | Filtrage réseau Netfilter, `nftables` Zero-Trust, `ufw`, `iptables`, cloisonnement DMZ/VLAN | `4` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer Firewall" />](https://github.com/0xCyberLiTech/Firewall) |
@@ -116,7 +139,7 @@ L'ensemble des procédures d'infrastructure, de durcissement et de supervision c
 | **INFRA & RÉSEAU** | [**NTPsec**](https://github.com/0xCyberLiTech/NTPsec) | Synchronisation horaire atomique sécurisée pour corrélation forensique | `1` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer NTPsec" />](https://github.com/0xCyberLiTech/NTPsec) |
 | **WEB & DATA** | [**Apache2 / LAMP**](https://github.com/0xCyberLiTech/Apache2) | Stack Web Debian (Apache2, PHP, MariaDB), VirtualHosts SSL/TLS | `7` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer Apache2" />](https://github.com/0xCyberLiTech/Apache2) |
 | **WEB & DATA** | [**MySQL / MariaDB**](https://github.com/0xCyberLiTech/MySQL) | Administration SGBD relationnel, durcissement des accès et sauvegardes | `1` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer MySQL" />](https://github.com/0xCyberLiTech/MySQL) |
-| **IA & SYSTÈME** | [**IA Souveraine**](https://github.com/0xCyberLiTech/IA) | Ollama & `llama-server` GPU Blackwell, Triple LLM (Ministral 14B / Qwen 9B / Gemma 4 26B MoE), RAG SQLite-vec, Whisper CUDA | `11` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer IA" />](https://github.com/0xCyberLiTech/IA) |
+| **IA & SYSTÈME** | [**IA Souveraine**](https://github.com/0xCyberLiTech/IA) | Ollama & `llama-server b13171` GPU Blackwell, Triple LLM (Qwen 4 35B MoE / Ministral 14B / Qwen 9B), RAG SQLite-vec, Whisper CUDA | `11` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer IA" />](https://github.com/0xCyberLiTech/IA) |
 | **IA & SYSTÈME** | [**Astuces Linux**](https://github.com/0xCyberLiTech/Astuces) | Runbooks d'administration système, diagnostic CLI et automatisation | `7` | [<img src="https://raw.githubusercontent.com/0xCyberLiTech/0xcyberlitech/main/assets/btn-explore.svg" alt="Explorer Astuces" />](https://github.com/0xCyberLiTech/Astuces) |
 
 <!-- MASTER-FOOTER-START -->
